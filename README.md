@@ -1,4 +1,6 @@
-# internetVin Terminal
+# WorkDesk Terminal
+
+> **Fork notice.** This is a metadata-only rebrand of [internetvin/internetvin-terminal](https://github.com/internetvin/internetvin-terminal) by [Vin Verma](https://github.com/internetvin), maintained for the [WorkDesk OS](https://github.com/BenaliHQ/workdesk-os) distribution. No behavior changes from upstream at this commit. License (MIT) and credit preserved. Upstream tracked via `git remote upstream`; fixes pulled as needed.
 
 An embedded terminal for Obsidian with multi-tab support, backlink autocomplete, and drag-and-drop file paths.
 
